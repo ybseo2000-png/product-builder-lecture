@@ -65868,13 +65868,13 @@
       "status": "complete",
       "items": [],
       "totalCount": 0,
-      "collectedAt": "2026-10-27T06:26:07.244877+00:00"
+      "collectedAt": "2026-11-01T19:05:06.598967+00:00"
     },
     "2026-12": {
       "status": "complete",
       "items": [],
       "totalCount": 0,
-      "collectedAt": "2026-10-27T06:26:08.285467+00:00"
+      "collectedAt": "2026-11-01T19:05:07.859779+00:00"
     }
   },
   "items": [
@@ -131339,7 +131339,7 @@
   "totalCount": 7273,
   "completedMonths": 60,
   "completed": true,
-  "updatedAt": "2026-10-27T06:26:08.711434+00:00",
+  "updatedAt": "2026-11-01T19:05:08.233729+00:00",
   "source": "나라장터 검색조건에 의한 입찰공고용역조회",
   "keyword": "관광",
   "period": "2022-01-01~2026-12-31"
