@@ -65866,18 +65866,289 @@
     },
     "2026-11": {
       "status": "complete",
-      "items": [],
-      "totalCount": 0,
-      "collectedAt": "2026-11-01T19:05:06.598967+00:00"
+      "items": [
+        {
+          "id": "R26BK01803514-000",
+          "title": "직지권역 휴양관광단지 조성 기본구상 및 타당성 조사 연구용역(협상에의한 계약)",
+          "noticeType": "등록공고",
+          "agency": "경상북도 김천시",
+          "classification": "학술연구서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803514&bidPbancOrd=000",
+          "postedAt": "2026-11-02 13:25:27"
+        },
+        {
+          "id": "R26BK01804229-000",
+          "title": "2027 한국관광통합플랫폼 VISITKOREA 운영 및 유지관리",
+          "noticeType": "등록공고",
+          "agency": "한국관광공사",
+          "classification": "운영 및 유지관리",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804229&bidPbancOrd=000",
+          "postedAt": "2026-11-02 15:26:43"
+        },
+        {
+          "id": "R26BK01804051-000",
+          "title": "국내·외 관광객 쇼핑 픽업·배송 지원 프로모션",
+          "noticeType": "재공고",
+          "agency": "부산관광공사",
+          "classification": "운송서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804051&bidPbancOrd=000",
+          "postedAt": "2026-11-02 15:30:37"
+        },
+        {
+          "id": "R26BK01804645-000",
+          "title": "삼미랑마을 관광소득 증진 및 자치연금 기반 조성사업 용역",
+          "noticeType": "재공고",
+          "agency": "한국어촌어항공단",
+          "classification": "행사 기획 및 대행",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804645&bidPbancOrd=000",
+          "postedAt": "2026-11-02 16:32:18"
+        },
+        {
+          "id": "R26BK01805276-000",
+          "title": "2026년도 직업교육 혁신지구 글로벌 관광 분야 음식조리 직무 고숙련심화과정 위탁 용역",
+          "noticeType": "등록공고",
+          "agency": "부산광역시교육청",
+          "classification": "교육서비스 ",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805276&bidPbancOrd=000",
+          "postedAt": "2026-11-02 20:01:55"
+        },
+        {
+          "id": "R26BK01805974-000",
+          "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+          "noticeType": "등록공고",
+          "agency": "재단법인울산문화관광재단",
+          "classification": "여행서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805974&bidPbancOrd=000",
+          "postedAt": "2026-11-03 13:40:16"
+        },
+        {
+          "id": "R26BK01807147-000",
+          "title": "강진 로컬테마상권 스토리텔링 및 관광상품개발",
+          "noticeType": "등록공고",
+          "agency": "주식회사 로컬365",
+          "classification": "여행서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807147&bidPbancOrd=000",
+          "postedAt": "2026-11-03 15:25:40"
+        },
+        {
+          "id": "R26BK01807147-001",
+          "title": "강진 로컬테마상권 스토리텔링 및 관광상품개발",
+          "noticeType": "변경공고",
+          "agency": "주식회사 로컬365",
+          "classification": "여행서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807147&bidPbancOrd=001",
+          "postedAt": "2026-11-03 15:59:21"
+        },
+        {
+          "id": "R26BK01807310-000",
+          "title": "「스마트 관광활성화 통합 CMS」 상권B.I 특화 굿즈 개발 용역",
+          "noticeType": "등록공고",
+          "agency": "거제고현자율상권조합",
+          "classification": " 디자인",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807310&bidPbancOrd=000",
+          "postedAt": "2026-11-03 16:03:17"
+        },
+        {
+          "id": "R26BK01805974-001",
+          "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+          "noticeType": "취소공고",
+          "agency": "재단법인울산문화관광재단",
+          "classification": "여행서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805974&bidPbancOrd=001",
+          "postedAt": "2026-11-04 13:21:55"
+        },
+        {
+          "id": "R26BK01809363-000",
+          "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+          "noticeType": "등록공고",
+          "agency": "재단법인울산문화관광재단",
+          "classification": "여행서비스",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809363&bidPbancOrd=000",
+          "postedAt": "2026-11-04 13:49:09"
+        },
+        {
+          "id": "R26BK01812475-000",
+          "title": "2027년 지역관광 안테나숍 운영 및 활성화 용역",
+          "noticeType": "등록공고",
+          "agency": "재단법인 서울관광재단",
+          "classification": "기타",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812475&bidPbancOrd=000",
+          "postedAt": "2026-11-05 14:29:09"
+        },
+        {
+          "id": "R26BK01812363-000",
+          "title": "2027년 상반기 KTV 외주 프로그램 제작 용역(관광문화)",
+          "noticeType": "등록공고",
+          "agency": "조달청 대전지방조달청",
+          "classification": "디지털콘텐츠 개발",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812363&bidPbancOrd=000",
+          "postedAt": "2026-11-05 16:01:55"
+        },
+        {
+          "id": "R26BK01815755-000",
+          "title": "금강권 역사문화관광 플랫폼 구축사업 영상 제작 용역",
+          "noticeType": "등록공고",
+          "agency": "충청남도 부여군",
+          "classification": "디지털콘텐츠 개발",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815755&bidPbancOrd=000",
+          "postedAt": "2026-11-06 17:25:56"
+        },
+        {
+          "id": "R26BK01807382-000",
+          "title": "곡성 레저케이션 관광스테이 조성사업 감리 용역(전기)",
+          "noticeType": "등록공고",
+          "agency": "전남광주통합특별시 곡성군",
+          "classification": "감리",
+          "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807382&bidPbancOrd=000",
+          "postedAt": "2026-11-03 16:08:50"
+        }
+      ],
+      "totalCount": 15,
+      "collectedAt": "2026-11-08T19:06:48.132293+00:00"
     },
     "2026-12": {
       "status": "complete",
       "items": [],
       "totalCount": 0,
-      "collectedAt": "2026-11-01T19:05:07.859779+00:00"
+      "collectedAt": "2026-11-08T19:06:49.298884+00:00"
     }
   },
   "items": [
+    {
+      "id": "R26BK01815755-000",
+      "title": "금강권 역사문화관광 플랫폼 구축사업 영상 제작 용역",
+      "noticeType": "등록공고",
+      "agency": "충청남도 부여군",
+      "classification": "디지털콘텐츠 개발",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01815755&bidPbancOrd=000",
+      "postedAt": "2026-11-06 17:25:56"
+    },
+    {
+      "id": "R26BK01812363-000",
+      "title": "2027년 상반기 KTV 외주 프로그램 제작 용역(관광문화)",
+      "noticeType": "등록공고",
+      "agency": "조달청 대전지방조달청",
+      "classification": "디지털콘텐츠 개발",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812363&bidPbancOrd=000",
+      "postedAt": "2026-11-05 16:01:55"
+    },
+    {
+      "id": "R26BK01812475-000",
+      "title": "2027년 지역관광 안테나숍 운영 및 활성화 용역",
+      "noticeType": "등록공고",
+      "agency": "재단법인 서울관광재단",
+      "classification": "기타",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01812475&bidPbancOrd=000",
+      "postedAt": "2026-11-05 14:29:09"
+    },
+    {
+      "id": "R26BK01809363-000",
+      "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+      "noticeType": "등록공고",
+      "agency": "재단법인울산문화관광재단",
+      "classification": "여행서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01809363&bidPbancOrd=000",
+      "postedAt": "2026-11-04 13:49:09"
+    },
+    {
+      "id": "R26BK01805974-001",
+      "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+      "noticeType": "취소공고",
+      "agency": "재단법인울산문화관광재단",
+      "classification": "여행서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805974&bidPbancOrd=001",
+      "postedAt": "2026-11-04 13:21:55"
+    },
+    {
+      "id": "R26BK01807382-000",
+      "title": "곡성 레저케이션 관광스테이 조성사업 감리 용역(전기)",
+      "noticeType": "등록공고",
+      "agency": "전남광주통합특별시 곡성군",
+      "classification": "감리",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807382&bidPbancOrd=000",
+      "postedAt": "2026-11-03 16:08:50"
+    },
+    {
+      "id": "R26BK01807310-000",
+      "title": "「스마트 관광활성화 통합 CMS」 상권B.I 특화 굿즈 개발 용역",
+      "noticeType": "등록공고",
+      "agency": "거제고현자율상권조합",
+      "classification": " 디자인",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807310&bidPbancOrd=000",
+      "postedAt": "2026-11-03 16:03:17"
+    },
+    {
+      "id": "R26BK01807147-001",
+      "title": "강진 로컬테마상권 스토리텔링 및 관광상품개발",
+      "noticeType": "변경공고",
+      "agency": "주식회사 로컬365",
+      "classification": "여행서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807147&bidPbancOrd=001",
+      "postedAt": "2026-11-03 15:59:21"
+    },
+    {
+      "id": "R26BK01807147-000",
+      "title": "강진 로컬테마상권 스토리텔링 및 관광상품개발",
+      "noticeType": "등록공고",
+      "agency": "주식회사 로컬365",
+      "classification": "여행서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01807147&bidPbancOrd=000",
+      "postedAt": "2026-11-03 15:25:40"
+    },
+    {
+      "id": "R26BK01805974-000",
+      "title": "2026 울산 무장애 관광기업 인큐베이팅 사업 연계 팸투어 운영 용역",
+      "noticeType": "등록공고",
+      "agency": "재단법인울산문화관광재단",
+      "classification": "여행서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805974&bidPbancOrd=000",
+      "postedAt": "2026-11-03 13:40:16"
+    },
+    {
+      "id": "R26BK01805276-000",
+      "title": "2026년도 직업교육 혁신지구 글로벌 관광 분야 음식조리 직무 고숙련심화과정 위탁 용역",
+      "noticeType": "등록공고",
+      "agency": "부산광역시교육청",
+      "classification": "교육서비스 ",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01805276&bidPbancOrd=000",
+      "postedAt": "2026-11-02 20:01:55"
+    },
+    {
+      "id": "R26BK01804645-000",
+      "title": "삼미랑마을 관광소득 증진 및 자치연금 기반 조성사업 용역",
+      "noticeType": "재공고",
+      "agency": "한국어촌어항공단",
+      "classification": "행사 기획 및 대행",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804645&bidPbancOrd=000",
+      "postedAt": "2026-11-02 16:32:18"
+    },
+    {
+      "id": "R26BK01804051-000",
+      "title": "국내·외 관광객 쇼핑 픽업·배송 지원 프로모션",
+      "noticeType": "재공고",
+      "agency": "부산관광공사",
+      "classification": "운송서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804051&bidPbancOrd=000",
+      "postedAt": "2026-11-02 15:30:37"
+    },
+    {
+      "id": "R26BK01804229-000",
+      "title": "2027 한국관광통합플랫폼 VISITKOREA 운영 및 유지관리",
+      "noticeType": "등록공고",
+      "agency": "한국관광공사",
+      "classification": "운영 및 유지관리",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01804229&bidPbancOrd=000",
+      "postedAt": "2026-11-02 15:26:43"
+    },
+    {
+      "id": "R26BK01803514-000",
+      "title": "직지권역 휴양관광단지 조성 기본구상 및 타당성 조사 연구용역(협상에의한 계약)",
+      "noticeType": "등록공고",
+      "agency": "경상북도 김천시",
+      "classification": "학술연구서비스",
+      "url": "https://www.g2b.go.kr/link/PNPE027_01/single/?bidPbancNo=R26BK01803514&bidPbancOrd=000",
+      "postedAt": "2026-11-02 13:25:27"
+    },
     {
       "id": "R26BK01793424-000",
       "title": "2027년 화성시문화관광재단 도서관 정보화시스템 유지보수 ",
@@ -131336,10 +131607,10 @@
       "postedAt": "2022-01-03 16:03:59"
     }
   ],
-  "totalCount": 7273,
+  "totalCount": 7288,
   "completedMonths": 60,
   "completed": true,
-  "updatedAt": "2026-11-01T19:05:08.233729+00:00",
+  "updatedAt": "2026-11-08T19:06:49.719970+00:00",
   "source": "나라장터 검색조건에 의한 입찰공고용역조회",
   "keyword": "관광",
   "period": "2022-01-01~2026-12-31"
