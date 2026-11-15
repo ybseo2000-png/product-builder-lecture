@@ -1,5 +1,5 @@
 {
-  "status": "ready",
+  "status": "partial",
   "months": {
     "2022-01": {
       "status": "complete",
@@ -65865,7 +65865,7 @@
       "collectedAt": "2026-10-27T06:26:06.350565+00:00"
     },
     "2026-11": {
-      "status": "complete",
+      "status": "failed",
       "items": [
         {
           "id": "R26BK01803514-000",
@@ -131608,9 +131608,9 @@
     }
   ],
   "totalCount": 7288,
-  "completedMonths": 60,
-  "completed": true,
-  "updatedAt": "2026-11-08T19:06:49.719970+00:00",
+  "completedMonths": 59,
+  "completed": false,
+  "updatedAt": "2026-11-15T19:08:26.453127+00:00",
   "source": "나라장터 검색조건에 의한 입찰공고용역조회",
   "keyword": "관광",
   "period": "2022-01-01~2026-12-31"
